@@ -25,7 +25,7 @@ Clone a repository from the Internet...을 클릭합니다.
 AlgoLeadMe를 검색하여 레포지토리를 선택하거나, 레포지토리 URL을 직접 입력합니다.
 
 Local path에는 레포지토리를 저장할 폴더를 지정합니다.
-<br>
+<br><br>
 
 ![image](https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/100560031/f5f09b27-df85-4d68-8c7e-a3090f4401e8)
 <br>
@@ -40,9 +40,9 @@ Git 추적이 적용된 상태입니다.
 <br>
 
 new branch를 눌러 새로운 브랜치를 생성합니다.
-<br><br>
 
 이 상태로 문제를 하나 풀어보겠습니다.
+<br><br>
 
 ![image](https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/100560031/728519b8-3ac4-4b17-be49-1cb577932fb0)
 ![image](https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/100560031/edf9037c-4c7c-4e8c-8a4d-aeb06e778510)
