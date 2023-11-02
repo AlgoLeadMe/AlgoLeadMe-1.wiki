@@ -110,6 +110,10 @@ _(아래 그림은 문제를 다 풀고, 소스 파일을 만든 상태입니다
 
 <img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/100560031/7f2f1477-2673-457b-8846-b0d5b2cbf1e6" width = 800>
 
+<br><br><br><br><br>
+
+다음은 **PR을 작성하는 방법**으로 찾아뵙겠습니다.
+
 </div>
 
 <hr>
