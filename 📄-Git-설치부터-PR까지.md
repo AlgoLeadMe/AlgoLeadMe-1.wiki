@@ -112,7 +112,7 @@ _(아래 그림은 문제를 다 풀고, 소스 파일을 만든 상태입니다
 
 <br><br><br><br><br>
 
-다음은 **PR을 작성하는 방법**으로 찾아뵙겠습니다.
+다음은 [PR을 작성하는 방법](https://github.com/AlgoLeadMe/AlgoLeadMe-1/wiki/%F0%9F%93%84-PR-%EC%9E%91%EC%84%B1%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)으로 찾아뵙겠습니다.
 
 </div>
 
