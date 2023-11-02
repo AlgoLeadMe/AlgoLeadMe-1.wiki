@@ -12,13 +12,13 @@
 
 <br><br>
 
-<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/100560031/91fed785-a490-48c9-89d4-6f6a7769b971" width = 600>
+<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/100560031/91fed785-a490-48c9-89d4-6f6a7769b971" width = 800>
 
 <br><br><br><br><br>
 
 **Github 계정**에 로그인합니다.
 
-<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/100560031/66e802d7-65f8-462e-88db-838274f574ca" width = 600>
+<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/100560031/66e802d7-65f8-462e-88db-838274f574ca" width = 800>
 
 <br><br><br><br><br>
 
