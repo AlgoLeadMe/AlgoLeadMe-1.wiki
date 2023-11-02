@@ -86,6 +86,14 @@ _(아래 그림은 문제를 다 풀고, 소스 파일을 만든 상태입니다
 
 <br><br><br><br><br>
 
+만약, 문제 유형이 무엇인 지 잘 모르겠다면,
+
+**Gpt** 에게 **해당 문제 사이트** 와 **문제 이름** 을 넘겨주면 답해줍니다.
+
+<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/116813010/9d12ee91-fbd6-4b04-8b10-4ce721a67094" width = 700>
+
+<br><br><br><br><br>
+
 ```commit```을 하면 ```fetch```였던 버튼이 ```push```로 바뀝니다. 눌러줍니다.
 
 <img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/100560031/a23f3b05-675a-434c-880c-c80380be7d43" width = 500>
