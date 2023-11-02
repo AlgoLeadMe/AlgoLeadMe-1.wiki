@@ -38,6 +38,8 @@
 
 이제 자신의 예술 솜씨와, **코딩을 아예 모르는 사람이 봐도 이해할 수 있을 정도**의 전달력으로 **정성을 들인 PR을 작성**합니다.
 
+**Github에서 사용하는 언어**는 **Markdown** 이므로, [[Github 블로그] 마크다운(Markdown) 문법 총 정리](https://ansohxxn.github.io/blog/markdown/) 링크를 참고해서 작성하도록 한다.
+
 <hr>
 
 <img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/116813010/93107c66-e068-41fc-82b6-1a0eb06d4c69" width = 800>
