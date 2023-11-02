@@ -1,7 +1,5 @@
 <br>
 
-## 📄 Git 설치부터 PR까지
-
 <div align="center">
 
 <br><br>
