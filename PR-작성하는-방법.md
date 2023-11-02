@@ -1,0 +1,66 @@
+<div align="center">
+
+[📄Git 설치부터 PR까지](https://github.com/AlgoLeadMe/AlgoLeadMe-1/wiki/%F0%9F%93%84-Git-%EC%84%A4%EC%B9%98%EB%B6%80%ED%84%B0-PR%EA%B9%8C%EC%A7%80) 이후의 내용입니다.
+
+<br><br><br><br><br>
+
+먼저 **제목**으로 ```1-tgyuuAn``` 과 같이, ```내가 제출하는 PR의 스터디 차수 - 나의 Github 아이디``` 를 기입해줍니다.
+
+내가 **첫 번째로 올리는 PR**이라면 ```1-tgyuuAn```이고, **두 번째로 올리는 PR**이라면 ```2-tgyuuAn``` 이라고 적어주시면 됩니다.
+
+<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/116813010/0a1138cc-e5c6-4aa6-99df-7572b5f36f76" width = 800>
+
+<br><br><br><br><br>
+
+그리고, 오른쪽 메뉴에서 **Reviewrs**에 **나를 제외한 스터디 팀원**을 **추가**해주시면 됩니다.
+
+<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/116813010/52fd683e-29a5-4973-8f81-10d59a0f048f" width = 800>
+
+<br><br>
+
+저는 **1팀**에 소속되어 있기 때문에, **저를 제외한 나머지 세 분을 추가**시켰습니다.
+
+<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/116813010/14f7e1b6-35ca-4e85-a651-4238f5bb6366" width = 400>
+
+<br><br><br><br><br>
+
+그리고, **Asignees**에 **나 자신**을 등록해줍니다.
+
+<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/116813010/21d09608-c551-422e-b799-51b67a849e23" width = 800>
+
+<br><br><br><br><br>
+
+마지막으로 **Label**을 **자기 자신 이름의 Label**과, **리뷰 기다리는 중🔥Label**을 달아주면 PR 작성 준비는 끝입니다.
+
+<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/116813010/87ef00b2-10b5-4722-9794-52a30d363b41" width = 800>
+
+<br><br><br><br><br>
+
+이제 자신의 예술 솜씨와, **코딩을 아예 모르는 사람이 봐도 이해할 수 있을 정도**의 전달력으로 **정성을 들인 PR을 작성**합니다.
+
+<hr>
+
+<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/116813010/93107c66-e068-41fc-82b6-1a0eb06d4c69" width = 800>
+
+<hr>
+
+<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/116813010/94d9bd11-231b-4833-8d67-9b737cf6f0e4" width = 800>
+
+<hr>
+
+_(여담이지만 저는 미리 캔버스 + 그림판으로 시각자료를 최대한 사용합니다.)_
+
+<br><br><br><br><br>
+
+이런 것들은 다 기록에 남으므로, **새롭게 알게 된 내용**이 있다면, 반드시 정성스럽게 작성 해준다. **레퍼런스 출처도 반드시 남기기**
+
+<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/116813010/51d092d9-24cc-4756-adc6-ecfb80d18f89" width = 800>
+
+<br><br><br><br><br>
+
+다음은 **코드 리뷰하는 방법**으로 찾아뵙겠습니다.
+
+</div>
+
+
+**write by :** [tgyuuAn](https://github.com/tgyuuAn)
