@@ -10,13 +10,17 @@
 
 <img src="https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/48265129/c62ee8c4-7b78-4aae-b45b-71550d88f546">
 
-<br>
+<br><br><br>
 
 <b>| N차시 : 14차시 | 날짜 : 2023.11.03 | 문제유형 : [BFS, 구현, 그리디 등] | 링크 : [문제 제목](URL) | 풀이 ISSUE 링크 : [#이슈 번호](URL) |<b>
 
 좌측 부터 **차시**, **날짜**, **문제유형**, **문제 링크**, **풀이 ISSUE 링크** 순서로 작성해주세요.
 
+<br><br><br>
+
 <img src="https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/48265129/f313295c-6156-446f-a223-99f67bfb4fb4">
+
+<br><br><br>
 
 위와 같이 작성하면 됩니다.
 
