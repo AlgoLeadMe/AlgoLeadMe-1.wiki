@@ -20,14 +20,18 @@
 
 **문제 유형**은 문제를 담고있는 **폴더 명**으로 써줍니다.
 
-**풀이PR 링크**는 **PR번호**가 필요합니다. **PR번호**는 **Pull requests**페이지에서 마지막 **PR**의 번호에 **1**을 추가한 번호를 사용하거나
+**풀이PR 링크**는 **PR번호**가 필요합니다. **PR번호**는 **Pull requests**페이지에서 마지막 **PR**의 번호에 **1**을 추가한 번호를 사용하는 방법이 첫째로 있습니다.
 
 <br><br>
 <img width="600" alt="image" src="https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/48265129/fe0b8d29-bb63-4609-b947-f9a95364a8b2">
 
+<br><br>
 
+마지막 번호가 **43**이며, 바로 다음 **PR**은 **44**로 지정되므로 **44**를 입력해주면 됩니다.
 
+!주의사항 **PR**을 즉시하시지 않는다면 다른 분이 해당 번호의 **PR**을 제출할 수도 있으니 주의해주세요.
 
+<br><br>
 
 <img src="https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/48265129/f761282f-31d4-456e-80c3-76d4c9723918" width=800>
 
