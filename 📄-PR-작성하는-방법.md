@@ -2,6 +2,17 @@
 
 [📄Git 설치부터 PR까지](https://github.com/AlgoLeadMe/AlgoLeadMe-1/wiki/%F0%9F%93%84-Git-%EC%84%A4%EC%B9%98%EB%B6%80%ED%84%B0-PR%EA%B9%8C%EC%A7%80) 이후의 내용입니다.
 
+<div align="left">
+
+### 요약
+1. 제목 작성: `내가 제출하는 PR의 스터디 차수 - 자신의 Github 아이디` 형식을 사용합니다.
+2. `Reviewers`에 자신를 제외한 스터디 팀원을 추가합니다.
+3. `Assignees`에 자신을 등록합니다.
+4. `Label`에 자신의 이름과 `리뷰 기다리는 중🔥` 라벨을 추가합니다.
+5. `PR`내용을 작성합니다.
+6. 새롭게 알게 된 내용이 있다면 정성스럽게 작성합니다.
+7. `Create pull request`버튼을 누르면 `PR`이 제출됩니다.
+</div>
 <br><br><br><br><br>
 
 먼저 **제목**으로 ```1-tgyuuAn``` 과 같이, ```내가 제출하는 PR의 스터디 차수 - 나의 Github 아이디``` 를 기입해줍니다.
