@@ -44,19 +44,19 @@ _(**원격 레포지토리에 있는 파일을 해당 폴더로 그대로 복사
 <img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/100560031/f5f09b27-df85-4d68-8c7e-a3090f4401e8" width = 800>
 
 <br><br><br><br><br>
+이번엔 **브랜치를 새로 생성**해보겠습니다. ```ex) 1-tgyuuAn```
+
+```new branch```를 눌러 **새로운 브랜치를 생성** 합니다.
+
+<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/116813010/15df28f3-8778-4a86-824c-0191c31639a7" width = 800>
+
+<br><br><br><br><br>
 
 현재는 **main 브랜치** 를 바라보고 있는데,
 
 아래 그림처럼 **다른 브랜치를 선택해서 다른 브랜치도 동기화 시킬 수 있습니다.**
 
 <img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/100560031/c13e970a-eb55-4ed3-8b38-f4e98b12a632" width = 800>
-
-<br><br><br><br><br>
-이번엔 **브랜치를 새로 생성**해보겠습니다. ```ex) 1-tgyuuAn```
-
-```new branch```를 눌러 **새로운 브랜치를 생성** 합니다.
-
-<img src = "https://github.com/AlgoLeadMe/AlgoLeadMe-1/assets/116813010/15df28f3-8778-4a86-824c-0191c31639a7" width = 800>
 
 <br>
 
