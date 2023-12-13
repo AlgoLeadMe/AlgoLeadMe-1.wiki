@@ -13,6 +13,11 @@
 6. 새롭게 알게 된 내용이 있다면 정성스럽게 작성합니다.
 7. `Create pull request`버튼을 누르면 `PR`이 제출됩니다.
 </div>
+
+<br><br><br><br><br>
+
+[제출 시 README 작성하는 법](https://github.com/AlgoLeadMe/AlgoLeadMe-1/wiki/%F0%9F%93%84-%EC%A0%9C%EC%B6%9C-%EC%8B%9C-README-%EC%9E%91%EC%84%B1%ED%95%98%EB%8A%94-%EB%B2%95)
+
 <br><br><br><br><br>
 
 먼저 **제목**으로 ```1-tgyuuAn``` 과 같이, ```내가 제출하는 PR의 스터디 차수 - 나의 Github 아이디``` 를 기입해줍니다.
