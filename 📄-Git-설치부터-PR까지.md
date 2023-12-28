@@ -118,4 +118,4 @@ _(아래 그림은 문제를 다 풀고, 소스 파일을 만든 상태입니다
 
 <hr>
 
-**write by :** [Munbin-Lee](https://github.com/Munbin-Lee), [tgyuuAn](https://github.com/tgyuuAn)
+**written by :** [Munbin-Lee](https://github.com/Munbin-Lee), [tgyuuAn](https://github.com/tgyuuAn)
