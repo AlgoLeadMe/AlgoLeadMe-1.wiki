@@ -16,7 +16,7 @@
 
 <br><br><br><br><br>
 
-[제출 시 README 작성하는 법](https://github.com/AlgoLeadMe/AlgoLeadMe-1/wiki/%F0%9F%93%84-%EC%A0%9C%EC%B6%9C-%EC%8B%9C-README-%EC%9E%91%EC%84%B1%ED%95%98%EB%8A%94-%EB%B2%95)
+[제출 시 README 작성하는 법](https://github.com/AlgoLeadMe/AlgoLeadMe-1/wiki/%F0%9F%93%84-%EC%A0%9C%EC%B6%9C-%EC%8B%9C-README-%EC%9E%91%EC%84%B1%ED%95%98%EB%8A%94-%EB%B2%95) 을 반드시 먼저 봐주세요!
 
 <br><br><br><br><br>
 
