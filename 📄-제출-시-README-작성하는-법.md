@@ -46,4 +46,4 @@
 
 </div>
 
-**write by :** [pknujsp](https://github.com/pknujsp)
+**written by :** [pknujsp](https://github.com/pknujsp)
