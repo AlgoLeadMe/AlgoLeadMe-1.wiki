@@ -85,4 +85,4 @@ _(여담이지만 저는 미리 캔버스 + 그림판으로 시각자료를 최�
 </div>
 
 
-**write by :** [tgyuuAn](https://github.com/tgyuuAn)
+**written by :** [tgyuuAn](https://github.com/tgyuuAn)
