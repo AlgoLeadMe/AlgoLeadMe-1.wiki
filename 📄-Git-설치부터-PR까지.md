@@ -1,5 +1,13 @@
 <br>
 
+<div align="right">
+
+
+[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FAlgoLeadMe%2FAlgoLeadMe-1%2Fwiki%2F%25F0%259F%2593%2584-Git-%25EC%2584%25A4%25EC%25B9%2598%25EB%25B6%2580%25ED%2584%25B0-PR%25EA%25B9%258C%25EC%25A7%2580&count_bg=%23FFBA00&title_bg=%23FFBA00&icon=baidu.svg&icon_color=%23FFFFFF&title=%EB%B0%A9%EB%AC%B8+%ED%9A%9F%EC%88%98&edge_flat=true)](https://hits.seeyoufarm.com)
+<br>
+
+</div>
+
 <div align="center">
 
 <br><br>
