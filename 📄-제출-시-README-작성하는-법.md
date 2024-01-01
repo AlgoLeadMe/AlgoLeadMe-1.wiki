@@ -1,3 +1,13 @@
+<br>
+
+<div align="right">
+
+
+[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FAlgoLeadMe%2FAlgoLeadMe-1%2Fwiki%2F%25F0%259F%2593%2584-%25EC%25A0%259C%25EC%25B6%259C-%25EC%258B%259C-README-%25EC%259E%2591%25EC%2584%25B1%25ED%2595%2598%25EB%258A%2594-%25EB%25B2%2595https%3A%2F%2Fgithub.com%2FAlgoLeadMe%2FAlgoLeadMe-1%2Fwiki%2F%25F0%259F%2593%2584-%25EC%25A0%259C%25EC%25B6%259C-%25EC%258B%259C-README-%25EC%259E%2591%25EC%2584%25B1%25ED%2595%2598%25EB%258A%2594-%25EB%25B2%2595&count_bg=%23FFBA00&title_bg=%23FFBA00&icon=baidu.svg&icon_color=%23FFFFFF&title=%EB%B0%A9%EB%AC%B8+%ED%9A%9F%EC%88%98&edge_flat=true)](https://hits.seeyoufarm.com)
+<br><br><br><br>
+
+</div>
+
 <div align="center">
 
 문제를 푼 후에는 **반드시** 문제 풀이 기록을 남겨주세요.
