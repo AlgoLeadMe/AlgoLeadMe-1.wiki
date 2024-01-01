@@ -1,6 +1,17 @@
+<br>
+
+<div align="right">
+
+
+[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FAlgoLeadMe%2FAlgoLeadMe-1%2Fwiki%2F%25F0%259F%2593%2584-PR-%25EC%259E%2591%25EC%2584%25B1%25ED%2595%2598%25EB%258A%2594-%25EB%25B0%25A9%25EB%25B2%2595&count_bg=%23FFBA00&title_bg=%23FFBA00&icon=baidu.svg&icon_color=%23FFFFFF&title=%EB%B0%A9%EB%AC%B8+%ED%9A%9F%EC%88%98&edge_flat=true)](https://hits.seeyoufarm.com)
+<br><br><br><br>
+
+</div>
+
 <div align="center">
 
 [📄Git 설치부터 PR까지](https://github.com/AlgoLeadMe/AlgoLeadMe-1/wiki/%F0%9F%93%84-Git-%EC%84%A4%EC%B9%98%EB%B6%80%ED%84%B0-PR%EA%B9%8C%EC%A7%80) 이후의 내용입니다.
+<br><br><br><br>
 
 <div align="left">
 
